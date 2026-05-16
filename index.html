@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="text-center text-uppercase text-primary">Gestion Contact</h1>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card">
+                    <div class="card-header">Ajout Contact</div>
+                    <div class="card-body">
+                        <form action="">
+                            <input type="text" id="indice" hidden>
+                            <div class="form-group">
+                                <label for="">Prenom</label>
+                                <input type="text" name="prenom" id="prenom" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="">Nom</label>
+                                <input type="text" name="nom" id="nom" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="">Telephone</label>
+                                <input type="text" name="tel" id="tel" class="form-control">
+                            </div>
+                            <div class="mt-2">
+                                <button class="btn btn-success btn-sm" type="button" id="btn-add">Ajouter</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-8">
+                <div class="d-flex" style="gap: 8px;">
+                <label class="fw-bold align-self-center me-2">Recherche :</label>
+                <input type="text" id="search-input" class="form-control"
+                    placeholder="Rechercher un contact..." style="width: 250px;"
+                    oninput="rechercherContact()">
+            </div>
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Prenom</th>
+                            <th>Nom</th>
+                            <th>Telephone</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="liste_contact">
+                        
+                    </tbody>
+                </table>
+                <div class="pagination-controls">
+                    <button id="btn-prev" onclick="changerPage(-1)">⬅️</button>
+                    <span id="page-info">Page 1 / 1</span>
+                    <button id="btn-next" onclick="changerPage(1)">➡️</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
